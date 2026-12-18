@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "Upgrade your backtank and utilize the pressurized air to fly",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "sources": "https://github.com/${repository}",
+    "issues": "https://github.com/${repository}/issues"
+  },
+  "license": "CC0-1.0",
+  "environment": "*",
+  "accessWidener": "create_jetpack.accesswidener",
+  "jars": [
+    {
+      "file": "META-INF/jars/flightlib-1.21.1-fabric-4.0.36.jar"
+    }
+  ],
+  "entrypoints": {
+    "main": [
+      "com.possible_triangle.create_jetpack.CreateJetpackMod"
+    ],
+    "client": [
+      "com.possible_triangle.create_jetpack.CreateJetpackMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "flightlib": "*",
+    "fabric-language-kotlin": "^1.13.3",
+    "create": ">=6.0.10",
+    "forgeconfigapiport": "*"
+  }
+}
